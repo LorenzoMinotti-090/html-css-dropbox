@@ -5,11 +5,21 @@
   box-sizing: border-box;
 }
 
+img {
+  max-width: 100%;
+}
+
+ul {
+  list-style: none;
+}
+
 /*header*/
 header {
   padding: 20px;
-
-
+  height: 80px;
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
 }
 
 .nav {
@@ -25,6 +35,31 @@ header {
   justify-content: right;
 }
 
+.mb-20 {
+  margin-bottom: 20px;
+}
+
+.container {
+  width: 70%;
+  max-width: 900px;
+  margin: 0 auto;
+}
+
+.container-large {
+  width: 80%;
+  max-width: 1000px;
+  margin: 0 auto;
+}
+
+.btn {
+  background-color: #0061fe;
+  color: white;
+  padding: 8px 16px;
+  text-decoration: none;
+  border-radius: 4px;
+}
+
+
 /*hero*/
 .hero {
   background-color: deepskyblue;
@@ -32,47 +67,50 @@ header {
 
 }
 
-.hero-box {
-  background-color: brown;
-  width: 400px;
-  height: 300px;
-  display: flex;
-  flex-wrap: wrap;
-  padding: 20px;
-}
-
-.row {
-  display: flex;
-  flex-wrap: wrap;
-  gap: 20px;
-  justify-content: center;
-  object-fit: contain;
-  background-color: wheat;
+.link {
+  color: #333;
+  text-decoration: underline;
+  font-size: 14px;
+  margin-left: 10px;
 }
 /*abbonamenti*/
-.abbonamenti-box {
-  background-color: brown;
-  width: 400px;
-  height: 300px;
-  display: flex;
-  flex-wrap: wrap;
-  padding: 20px;
+.abbonamenti {
+    padding: 60px 0;
 }
+.cards {
+    display: flex;
+    justify-content: space-between;
+    gap: 20px;
+}
+.card {
+    background-color: #fff;
+    border: 1px solid #ccc;
+    padding: 20px;
+    width: 30%;
+    text-align: center;
+}
+.card .price {
+    color: #0061fe;
+    margin-bottom: 15px;
+}
+
+.card ul {
+    list-style: none;
+    margin-bottom: 20px;
+}
+
+.card li {
+    margin: 6px 0;
+}
+
 /*partner*/
-.partner-box {
-  background-color: brown;
-  width: 400px;
-  height: 300px;
-  display: flex;
-  flex-wrap: wrap;
-  padding: 20px;
+
+.partner {
+    background-color: #f5f5f5;
+    padding: 60px 0;
 }
-/*buisness*/
-.buisness-box {
-  background-color: brown;
-  width: 400px;
-  height: 300px;
-  display: flex;
-  flex-wrap: wrap;
-  padding: 20px;
+.partner-content {
+    display: flex;
+    align-items: center;
+    gap: 40px;
 }
